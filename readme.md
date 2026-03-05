@@ -1,0 +1,1 @@
+an app for python practice using nginx as waiteer as reverse proxy at 80 -> systemctl start nginx, edit some config files, vi /etc/nginx/sites-enabled/default->which doesnot expose the pythons poort and python app is served using flask at 5000, using virt env installed flask, checkout some of the tutorials on mobile too 
